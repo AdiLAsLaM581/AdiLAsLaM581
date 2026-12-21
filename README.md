@@ -8,8 +8,8 @@
   <a href="https://adil-portfolio-neon.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/muhammad-adil-3a1b69270"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:adilaslam581a@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://drive.google.com/file/d/1QCCrE9yMVRnGAupkbElHiewJRZexb7Dp/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-24292F?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
-  <a href="https://github.com/AdiLAsLaM581/AdiLAsLaM581/tree/main/certificates"><img src="https://img.shields.io/badge/Certificates-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Certificates"/></a>
+  <a href="https://drive.google.com/file/d/1Fb0TVe_Lw8kz-lvGqKLzntOMYPkrw6eK/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-24292F?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
+  <a href="https://drive.google.com/drive/folders/1NKaAUssv3vmjmjRHhBFeTEdUD11pZbw8?usp=drive_link"><img src="https://img.shields.io/badge/Certificates-24292F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Certificates"/></a>
 </p>
 
 ---
